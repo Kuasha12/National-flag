@@ -1,0 +1,29 @@
+body {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 1500px;
+  height: 700px;
+}
+.flag {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  height: 200px;
+  background-color: green;
+  border: 2px solid black;
+}
+.circle {
+  width: 140px;
+  height: 140px;
+  background-color: red;
+  border-radius: 60%;
+}
+.big-div {
+  height: 700px;
+  width: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
